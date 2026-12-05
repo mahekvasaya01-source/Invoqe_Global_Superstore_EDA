@@ -1,0 +1,35 @@
+Global Superstore – Exploratory Data Analysis
+
+About the Project
+
+For this project, I worked with the Global Superstore dataset to explore sales data and understand the patterns behind it. The main aim was to clean the dataset, analyse the information and identify trends that could help in understanding business performance.
+
+ What I Worked On
+
+- Started by exploring the dataset and understanding its columns and data types.
+- Checked for missing values and duplicate records.
+- Cleaned and prepared the data for analysis.
+- Used boxplots and the IQR method to identify outliers in Sales.
+- Performed correlation analysis to understand relationships between numerical variables.
+- Calculated statistical measures to get a better understanding of the data.
+- Analysed sales across different years and months using charts.
+
+Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+ Files in This Repository
+
+- Colab Notebook:Contains the Python code and analysis carried out during the project.
+- Cleaned Dataset:Contains the dataset after preprocessing.
+
+ What I Learned
+
+Working on this project helped me get more comfortable with Python libraries and understand how data cleaning and exploratory analysis are carried out. I also got to practise using visualisations to identify patterns and make sense of raw data.
+
+This project gave me a better understanding of how data can be used to find useful business insights.
